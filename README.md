@@ -198,6 +198,7 @@
 - `ZoomableImageView.java`
 - `EditorActivity.java`
 
+<img width="684" height="1081" alt="image" src="https://github.com/user-attachments/assets/568f0866-ab72-4c68-8d1f-feef2654972b" />
 
 
 ### 6. 私密笔记本
@@ -243,6 +244,8 @@
 - `activity_private_notebook.xml`
 - `dialog_change_password.xml`
 
+<img width="1912" height="1079" alt="image" src="https://github.com/user-attachments/assets/29d10a6f-48bc-4b9d-91a9-4e1f27cb2e59" />
+<img width="694" height="803" alt="image" src="https://github.com/user-attachments/assets/2185f4cb-9b71-4c30-9355-b533aad2490d" />
 
 
 
