@@ -44,6 +44,7 @@
 - `activity_main.xml`：提供搜索输入框和搜索结果列表。
 - `NotePadProvider.java`：通过 ContentProvider 执行数据查询。
 
+<img width="698" height="584" alt="image" src="https://github.com/user-attachments/assets/f17ba2df-0ec0-42bf-a7aa-b8c3f09ace58" />
 
 
 ## 二、课程附加功能完成情况
@@ -76,6 +77,7 @@
 - `values/colors.xml`
 - `values-night/colors.xml`
 
+<img width="685" height="1204" alt="image" src="https://github.com/user-attachments/assets/f04e7ec0-61ba-42fc-b5f5-6c2a659ecf39" />
 
 
 ### 2. 记事本偏好设置
@@ -104,6 +106,7 @@
 - `NotePreferences.java`
 - `NotePadApplication.java`
 
+<img width="701" height="1047" alt="image" src="https://github.com/user-attachments/assets/fa16ff1b-d209-4c87-ba2a-ce4519ef8855" />
 
 
 ### 3. 笔记分类
@@ -138,6 +141,7 @@
 - `HomeActivity.java`
 - `EditorActivity.java`
 
+<img width="707" height="289" alt="image" src="https://github.com/user-attachments/assets/bf79e576-0397-44ad-a186-373a857e2fdd" />
 
 
 ### 4. 笔记便签
@@ -166,6 +170,7 @@
 - `PlanningStore.java`
 - `PlanningEditorActivity.java`
 
+<img width="657" height="626" alt="image" src="https://github.com/user-attachments/assets/66bc54d2-e564-4013-a77d-925130fd5966" />
 
 
 ### 5. 支持图片类型的笔记
